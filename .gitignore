@@ -1,0 +1,11 @@
+# PocketBase 运行数据
+pb_data/
+pb_migrations/
+
+# PocketBase 二进制（Windows/Linux/macOS 及各种版本后缀）
+/pocketbase*
+
+# 本地环境与系统文件
+.env
+.DS_Store
+Thumbs.db
